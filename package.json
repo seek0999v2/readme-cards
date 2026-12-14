@@ -1,0 +1,17 @@
+{
+  "name": "readme-cards",
+  "version": "1.0.0",
+  "description": "Minimal, self-hosted SVG cards for your README.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "readme-cards": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "examples": "node src/cli.js \"header seek0999v2 \\\"Minimal cards for your README · dot matrix on OLED\\\"\" \"repo seek0999v2/Polaris\" \"release seek0999v2/Polaris\" \"stats seek0999v2\" \"languages seek0999v2/Polaris\" \"calendar seek0999v2\" --out examples"
+  }
+}

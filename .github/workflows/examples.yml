@@ -1,0 +1,25 @@
+name: Examples
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          path: examples
+          commit-message: Update example cards
+          cards: |
+            header seek0999v2 "Minimal cards for your README · dot matrix on OLED"
+            repo seek0999v2/Polaris
+            release seek0999v2/Polaris
+            stats seek0999v2
+            languages seek0999v2/Polaris
+            calendar seek0999v2

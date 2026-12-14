@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="164" viewBox="0 0 424 164" role="img" aria-label="Polaris: 637 stars, 4 forks">
+<title>Polaris: 637 stars, 4 forks</title>
+<defs>
+<filter id="shadow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="bloom" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="1.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.6" fill="#000000" fill-opacity="0.05"/></pattern>
+<style>
+.float{animation:float 7s ease-in-out infinite}
+.shade{animation:shade 7s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
+.blink{animation:blink 2.4s steps(1) infinite}
+@keyframes float{50%{transform:translateY(-3px)}}
+@keyframes shade{50%{transform:scaleX(.94);opacity:.6}}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){.float,.shade,.blink{animation:none}}
+.mono{font-family:ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace;text-transform:uppercase}
+
+</style>
+</defs>
+<ellipse class="shade" cx="212" cy="150" rx="176" ry="6" fill="#000" opacity="0.18" filter="url(#shadow)"/>
+<g class="float">
+<g transform="translate(12 12)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, &#39;Noto Sans&#39;, Helvetica, Arial, sans-serif">
+<rect width="400" height="140" rx="20" fill="#f3f3ef"/>
+<rect width="400" height="140" rx="20" fill="url(#grain)"/>
+<rect x="0.5" y="0.5" width="399" height="139" rx="19.5" fill="none" stroke="#dededa"/>
+<rect x="0.5" y="0.5" width="399" height="139" rx="19.5" fill="none" stroke="url(#edge)"/>
+<circle cx="27" cy="27" r="3" fill="#ff3b30"/>
+<text x="37" y="31" class="mono" font-size="10" letter-spacing="1.6" fill="#86867e" text-anchor="start">Repository</text>
+
+<circle cx="290" cy="27.5" r="3.5" fill="#f1e05a"/><text x="376" y="31" class="mono" font-size="10" letter-spacing="1.6" fill="#86867e" text-anchor="end">JavaScript</text>
+<g><pattern id="p3" x="24" y="44" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.26" fill="#e0e0da"/></pattern><rect x="24" y="44" width="123" height="21" fill="url(#p3)"/><g fill="#0a0a0a"><circle cx="25.5" cy="45.5" r="1.26"/><circle cx="28.5" cy="45.5" r="1.26"/><circle cx="31.5" cy="45.5" r="1.26"/><circle cx="34.5" cy="45.5" r="1.26"/><circle cx="25.5" cy="48.5" r="1.26"/><circle cx="37.5" cy="48.5" r="1.26"/><circle cx="25.5" cy="51.5" r="1.26"/><circle cx="37.5" cy="51.5" r="1.26"/><circle cx="25.5" cy="54.5" r="1.26"/><circle cx="28.5" cy="54.5" r="1.26"/><circle cx="31.5" cy="54.5" r="1.26"/><circle cx="34.5" cy="54.5" r="1.26"/><circle cx="25.5" cy="57.5" r="1.26"/><circle cx="25.5" cy="60.5" r="1.26"/><circle cx="25.5" cy="63.5" r="1.26"/><circle cx="46.5" cy="45.5" r="1.26"/><circle cx="49.5" cy="45.5" r="1.26"/><circle cx="52.5" cy="45.5" r="1.26"/><circle cx="43.5" cy="48.5" r="1.26"/><circle cx="55.5" cy="48.5" r="1.26"/><circle cx="43.5" cy="51.5" r="1.26"/><circle cx="55.5" cy="51.5" r="1.26"/><circle cx="43.5" cy="54.5" r="1.26"/><circle cx="55.5" cy="54.5" r="1.26"/><circle cx="43.5" cy="57.5" r="1.26"/><circle cx="55.5" cy="57.5" r="1.26"/><circle cx="43.5" cy="60.5" r="1.26"/><circle cx="55.5" cy="60.5" r="1.26"/><circle cx="46.5" cy="63.5" r="1.26"/><circle cx="49.5" cy="63.5" r="1.26"/><circle cx="52.5" cy="63.5" r="1.26"/><circle cx="61.5" cy="45.5" r="1.26"/><circle cx="61.5" cy="48.5" r="1.26"/><circle cx="61.5" cy="51.5" r="1.26"/><circle cx="61.5" cy="54.5" r="1.26"/><circle cx="61.5" cy="57.5" r="1.26"/><circle cx="61.5" cy="60.5" r="1.26"/><circle cx="61.5" cy="63.5" r="1.26"/><circle cx="64.5" cy="63.5" r="1.26"/><circle cx="67.5" cy="63.5" r="1.26"/><circle cx="70.5" cy="63.5" r="1.26"/><circle cx="73.5" cy="63.5" r="1.26"/><circle cx="82.5" cy="45.5" r="1.26"/><circle cx="85.5" cy="45.5" r="1.26"/><circle cx="88.5" cy="45.5" r="1.26"/><circle cx="79.5" cy="48.5" r="1.26"/><circle cx="91.5" cy="48.5" r="1.26"/><circle cx="79.5" cy="51.5" r="1.26"/><circle cx="91.5" cy="51.5" r="1.26"/><circle cx="79.5" cy="54.5" r="1.26"/><circle cx="82.5" cy="54.5" r="1.26"/><circle cx="85.5" cy="54.5" r="1.26"/><circle cx="88.5" cy="54.5" r="1.26"/><circle cx="91.5" cy="54.5" r="1.26"/><circle cx="79.5" cy="57.5" r="1.26"/><circle cx="91.5" cy="57.5" r="1.26"/><circle cx="79.5" cy="60.5" r="1.26"/><circle cx="91.5" cy="60.5" r="1.26"/><circle cx="79.5" cy="63.5" r="1.26"/><circle cx="91.5" cy="63.5" r="1.26"/><circle cx="97.5" cy="45.5" r="1.26"/><circle cx="100.5" cy="45.5" r="1.26"/><circle cx="103.5" cy="45.5" r="1.26"/><circle cx="106.5" cy="45.5" r="1.26"/><circle cx="97.5" cy="48.5" r="1.26"/><circle cx="109.5" cy="48.5" r="1.26"/><circle cx="97.5" cy="51.5" r="1.26"/><circle cx="109.5" cy="51.5" r="1.26"/><circle cx="97.5" cy="54.5" r="1.26"/><circle cx="100.5" cy="54.5" r="1.26"/><circle cx="103.5" cy="54.5" r="1.26"/><circle cx="106.5" cy="54.5" r="1.26"/><circle cx="97.5" cy="57.5" r="1.26"/><circle cx="103.5" cy="57.5" r="1.26"/><circle cx="97.5" cy="60.5" r="1.26"/><circle cx="106.5" cy="60.5" r="1.26"/><circle cx="97.5" cy="63.5" r="1.26"/><circle cx="109.5" cy="63.5" r="1.26"/><circle cx="118.5" cy="45.5" r="1.26"/><circle cx="121.5" cy="45.5" r="1.26"/><circle cx="124.5" cy="45.5" r="1.26"/><circle cx="121.5" cy="48.5" r="1.26"/><circle cx="121.5" cy="51.5" r="1.26"/><circle cx="121.5" cy="54.5" r="1.26"/><circle cx="121.5" cy="57.5" r="1.26"/><circle cx="121.5" cy="60.5" r="1.26"/><circle cx="118.5" cy="63.5" r="1.26"/><circle cx="121.5" cy="63.5" r="1.26"/><circle cx="124.5" cy="63.5" r="1.26"/><circle cx="136.5" cy="45.5" r="1.26"/><circle cx="139.5" cy="45.5" r="1.26"/><circle cx="142.5" cy="45.5" r="1.26"/><circle cx="145.5" cy="45.5" r="1.26"/><circle cx="133.5" cy="48.5" r="1.26"/><circle cx="133.5" cy="51.5" r="1.26"/><circle cx="136.5" cy="54.5" r="1.26"/><circle cx="139.5" cy="54.5" r="1.26"/><circle cx="142.5" cy="54.5" r="1.26"/><circle cx="145.5" cy="57.5" r="1.26"/><circle cx="145.5" cy="60.5" r="1.26"/><circle cx="133.5" cy="63.5" r="1.26"/><circle cx="136.5" cy="63.5" r="1.26"/><circle cx="139.5" cy="63.5" r="1.26"/><circle cx="142.5" cy="63.5" r="1.26"/></g></g>
+<text x="24" y="88" font-size="12" fill="#4a4a46">Free Fortnite companion app for Windows: today&#39;s item shop, a</text>
+<text x="24" y="104" font-size="12" fill="#4a4a46">map of every chest and NPC, sprites, Infinite odds and patch cha…</text>
+<text x="24" y="124" class="mono" font-size="10" letter-spacing="1.6" fill="#86867e"><tspan fill="#0a0a0a">637</tspan> stars<tspan fill="#86867e">  ·  </tspan><tspan fill="#0a0a0a">4</tspan> forks</text>
+</g>
+</g>
+</svg>

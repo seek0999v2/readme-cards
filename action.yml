@@ -1,0 +1,27 @@
+name: readme-cards
+description: Minimal, self-hosted SVG cards for your README. Light and dark, no third-party service.
+author: seek0999v2
+branding:
+  icon: credit-card
+  color: gray-dark
+
+inputs:
+  cards:
+    description: 'One card per line: `<type> <target> [as <name>]`. Types: repo, release, stats, languages.'
+    required: true
+  path:
+    description: Folder to write the SVGs to.
+    default: cards
+  token:
+    description: Token used to read from the GitHub API.
+    default: ${{ github.token }}
+  commit:
+    description: Commit and push the cards when they change.
+    default: 'true'
+  commit-message:
+    description: Message for that commit.
+    default: Update README cards
+
+runs:
+  using: node24
+  main: src/action.js
